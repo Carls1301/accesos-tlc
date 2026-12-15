@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accesos TLC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: directo, cálido, de uso diario
+   IDEA: tablero de botones grandes, como mosaicos de un panel de control de iglesia
+   PICTURE: tres mosaicos de color con icono grande dibujado
+   COLOUR and TYPE: blanco/carbón, coral, azul profundo, verde; Archivo
+   LAYOUT: título breve, tres mosaicos en fila, apilados en móvil */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#141416);--ink:light-dark(#18181b,#f2f0ea);--mute:light-dark(#5b5b62,#a9a7a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{width:100%;max-width:760px;margin:0 auto;padding:clamp(24px,5vw,64px) clamp(12px,4vw,40px)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 clamp(24px,4vw,44px);font-size:17px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(14px,2.4vw,22px)}
+.tile{position:relative;display:flex;flex-direction:row;align-items:center;gap:clamp(18px,3vw,28px);min-height:170px;padding:clamp(20px,2.6vw,32px);border-radius:28px;color:#fff;text-decoration:none;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.08),0 18px 40px -18px rgba(0,0,0,.45);transition:transform .18s ease,box-shadow .18s ease}
+.tile:hover{transform:translateY(-4px);box-shadow:0 2px 0 rgba(0,0,0,.08),0 26px 50px -18px rgba(0,0,0,.55)}
+.tile:active{transform:translateY(0)}
+.tile:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+.tile::after{content:"";position:absolute;inset:auto -20% -40% auto;width:80%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.10)}
+.t1{background:linear-gradient(160deg,#ff6a4d,#d8391f)}
+.t2{background:linear-gradient(160deg,#2f6bd8,#173f97)}
+.t3{background:linear-gradient(160deg,#1f9a6a,#0c6645)}
+.ic{width:clamp(70px,18vw,130px);flex:none;height:auto;position:relative;z-index:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.lb{position:relative;z-index:1;flex:1}
+.lb b{display:block;font-size:clamp(20px,5.2vw,34px);line-height:1.1;font-weight:800;overflow-wrap:anywhere;hyphens:auto}
+.lb span{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:15px;opacity:.9}
+@media(max-width:480px){.tile{min-height:140px;padding:18px 16px;gap:14px;border-radius:22px}}
+</style>
+<main class="wrap">
+  <h1>Accesos TLC</h1>
+  <p class="sub">Templo La Cisterna · toca un icono para abrir</p>
+  <nav class="grid">
+    <a class="tile t1" href="https://carls1301.github.io/imparable/">
+      <svg class="ic" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="56" fill="rgba(255,255,255,.18)"/>
+        <path d="M60 18c6 16 24 26 24 50a24 24 0 0 1-48 0c0-12 6-20 12-26 0 10 4 16 10 18-4-14 0-30 2-42z" fill="#fff"/>
+        <path d="M60 64c4 6 10 10 10 18a10 10 0 0 1-20 0c0-6 4-10 10-18z" fill="#ffb199"/>
+      </svg>
+      <div class="lb"><b>Aporte Imparable</b><span>Ver aportes →</span></div>
+    </a>
+    <a class="tile t2" href="https://carls1301.github.io/acustica-tlc/">
+      <svg class="ic" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="56" fill="rgba(255,255,255,.18)"/>
+        <path d="M28 66V58a32 32 0 0 1 64 0v8" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+        <rect x="22" y="60" width="20" height="32" rx="8" fill="#fff"/>
+        <rect x="78" y="60" width="20" height="32" rx="8" fill="#fff"/>
+        <path d="M50 76v8M56 70v20M62 66v28M68 72v16" stroke="#9fc0ff" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <div class="lb"><b>Aporte Acústica TLC</b><span>Ver aportes →</span></div>
+    </a>
+    <a class="tile t3" href="https://carls1301.github.io/tlc-asistencia/">
+      <svg class="ic" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="56" fill="rgba(255,255,255,.18)"/>
+        <circle cx="42" cy="44" r="11" fill="#fff"/>
+        <path d="M22 82c0-12 9-20 20-20s20 8 20 20z" fill="#fff"/>
+        <circle cx="72" cy="40" r="9" fill="#bdf0d8"/>
+        <path d="M58 70c2-9 8-15 14-15 9 0 16 7 16 17z" fill="#bdf0d8"/>
+        <circle cx="84" cy="82" r="16" fill="#fff"/>
+        <path d="M76 82l6 6 10-11" fill="none" stroke="#0c6645" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="lb"><b>Asistencia Hnos TLC</b><span>Ver asistencia →</span></div>
+    </a>
+  </nav>
+</main>
+</body>
+</html>
